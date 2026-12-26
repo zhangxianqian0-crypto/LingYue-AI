@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="灵跃 AI">
+  <defs>
+    <radialGradient id="night" cx=".28" cy="1.1" r="1">
+      <stop stop-color="#1c3276"/><stop offset=".8" stop-color="#071327"/>
+    </radialGradient>
+    <linearGradient id="spectrum" x1=".12" y1=".83" x2=".89" y2=".16">
+      <stop stop-color="#989bff"/><stop offset=".23" stop-color="#506bff"/>
+      <stop offset=".45" stop-color="#187eff"/><stop offset=".63" stop-color="#0ab8ff"/>
+      <stop offset=".87" stop-color="#18f4eb"/><stop offset="1" stop-color="#c1ffff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".16" cy=".12" r=".71">
+      <stop stop-color="#98faff" stop-opacity=".88"/><stop offset="1" stop-color="#13adfb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#night)"/>
+  <path fill="url(#spectrum)" d="M87 13C89 10 93 12 92 16C83 47 84 51 113 55C117 56 116 60 112 61C76 70 65 78 44 113C42 117 37 116 38 111C47 81 43 74 15 71C11 70 11 66 16 65C50 56 66 44 87 13Z"/>
+  <path fill="url(#glow)" d="M87 13C89 10 93 12 92 16C83 47 84 51 113 55C117 56 116 60 112 61C76 70 65 78 44 113C42 117 37 116 38 111C47 81 43 74 15 71C11 70 11 66 16 65C50 56 66 44 87 13Z"/>
+  <path fill="#91e8ff" d="M37 16Q37 28 48 30Q35 33 30 46Q30 34 18 32Q31 29 37 16Z"/>
+</svg>
